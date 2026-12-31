@@ -18,3 +18,8 @@
 
 ### 3. 頻道刷頻紀錄（#一般）
 ![頻道刷頻紀錄](images/spam_messages.png)
+
+### 4. 更新之圖（應用程式改名為 Infiltrating bot#2674）
+> 原 `Guihua#2674`（成為成員時間：2026年9月29日）後續更名為 `Infiltrating bot#2674` 並更換頭像與橫幅。
+
+![更新之圖](images/bot_profile_updated.png)
